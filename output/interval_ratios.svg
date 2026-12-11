@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="25" text-anchor="middle" font-size="18">Отношение соседних длин f3</text>
+<path d="M80.0,45 V450 M80,45.0 H870" stroke="#ddd"/>
+<text x="80.0" y="470" text-anchor="middle" font-size="12">1</text>
+<text x="72" y="49.0" text-anchor="end" font-size="12">0.696</text>
+<path d="M238.0,45 V450 M80,126.0 H870" stroke="#ddd"/>
+<text x="238.0" y="470" text-anchor="middle" font-size="12">2.8</text>
+<text x="72" y="130.0" text-anchor="end" font-size="12">0.657</text>
+<path d="M396.0,45 V450 M80,207.0 H870" stroke="#ddd"/>
+<text x="396.0" y="470" text-anchor="middle" font-size="12">4.6</text>
+<text x="72" y="211.0" text-anchor="end" font-size="12">0.617</text>
+<path d="M554.0,45 V450 M80,288.0 H870" stroke="#ddd"/>
+<text x="554.0" y="470" text-anchor="middle" font-size="12">6.4</text>
+<text x="72" y="292.0" text-anchor="end" font-size="12">0.578</text>
+<path d="M712.0,45 V450 M80,369.0 H870" stroke="#ddd"/>
+<text x="712.0" y="470" text-anchor="middle" font-size="12">8.2</text>
+<text x="72" y="373.0" text-anchor="end" font-size="12">0.539</text>
+<path d="M870.0,45 V450 M80,450.0 H870" stroke="#ddd"/>
+<text x="870.0" y="470" text-anchor="middle" font-size="12">10</text>
+<text x="72" y="454.0" text-anchor="end" font-size="12">0.5</text>
+<polyline points="80.00,444.83 167.78,439.70 255.56,429.61 343.33,410.01 431.11,373.00 518.89,306.67 606.67,198.22 694.44,45.00" fill="none" stroke="#1769aa" stroke-width="2"/>
+<text x="865" y="63" text-anchor="end" fill="#1769aa" font-size="13">Дихотомия</text>
+<polyline points="80.00,205.75 167.78,205.75 255.56,205.75 343.33,205.75 431.11,205.75 518.89,205.75 606.67,205.75 694.44,205.75 782.22,205.75 870.00,205.75" fill="none" stroke="#c43c39" stroke-width="2"/>
+<text x="865" y="82" text-anchor="end" fill="#c43c39" font-size="13">Золотое сечение</text>
+<polyline points="80.00,205.71 167.78,205.87 255.56,205.45 343.33,206.55 431.11,203.66 518.89,211.23 606.67,191.34 694.44,243.07 782.22,105.12 870.00,450.00" fill="none" stroke="#18864b" stroke-width="2"/>
+<text x="865" y="101" text-anchor="end" fill="#18864b" font-size="13">Фибоначчи</text>
+<text x="475.0" y="505" text-anchor="middle">Итерация k</text>
+<text transform="translate(18 247.5) rotate(-90)" text-anchor="middle">L_(k+1) / L_k</text>
+</svg>
